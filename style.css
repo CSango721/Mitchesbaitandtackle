@@ -1,0 +1,136 @@
+
+/* --- General Layout --- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Roboto, sans-serif;
+  background-color: #f2f8f7;
+  color: #222;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #004c3f;
+  color: white;
+  padding: 1.2em 0;
+  text-align: center;
+}
+
+header h1 {
+  margin-bottom: 0.4em;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 1.5em;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ffd966;
+}
+
+/* --- Hero --- */
+#hero {
+  background: url('https://images.unsplash.com/photo-1521459467264-802e96e88f6d?auto=format&fit=crop&w=1400&q=60') center/cover no-repeat;
+  color: 004c3f);
+  text-align: center;
+  padding: 6em 1em;
+}
+
+#hero h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5em;
+}
+
+#hero p {
+  font-size: 1.1rem;
+}
+
+/* --- Sections --- */
+.content-section {
+  padding: 3em 1.5em;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.content-section h2 {
+  color: #004c3f;
+  margin-bottom: 1em;
+  border-bottom: 2px solid #004c3f;
+  display: inline-block;
+  padding-bottom: 0.2em;
+}
+
+/* --- Product Cards --- */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5em;
+  margin-top: 1.5em;
+}
+
+.product-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  padding: 1.5em;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.product-card h3 {
+  color: #007b63;
+  margin-bottom: 0.6em;
+}
+
+/* --- Footer --- */
+footer {
+  text-align: center;
+  padding: 1.5em;
+  background-color: #004c3f;
+  color: white;
+  margin-top: 3em;
+  font-size: 0.9rem;
+}
+
+/* --- Gallery Section --- */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1em;
+  margin-top: 1.5em;
+  text-align: center;
+}
+
+.gallery-grid img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.05);
+}
+
+.placeholder-text {
+  color: #555;
+  font-style: italic;
+  grid-column: 1 / -1;
+}
